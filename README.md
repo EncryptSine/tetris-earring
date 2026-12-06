@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/345e83d1-1865-433c-9a96-845e8c4b2080?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Tetris Earring
 
 An earring that plays Tetris by itself on a 6x10 RGB LED matrix.
